@@ -1,1 +1,3 @@
-Welcome to the ArunaCore wiki!
+Welcome to ArunaCore wiki!
+
+Comming Soon:tm: 
